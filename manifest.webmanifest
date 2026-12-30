@@ -1,0 +1,20 @@
+{
+  "name": "轻题 QFlow — 极简智能刷题平台",
+  "short_name": "轻题 QFlow",
+  "description": "极简、零广告、AI 驱动的沉浸式刷题平台",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fafafa",
+  "theme_color": "#fafafa",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/qflow-icon.svg?v=2",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

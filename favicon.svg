@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="qflow-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="55%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="qflow-spark" x1="20" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c7d2fe"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#qflow-bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+  <!-- Stylized Q ring + dynamic check/spark tail -->
+  <circle cx="30" cy="30" r="14.5" stroke="url(#qflow-spark)" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M36 37L47.5 48.5" stroke="#38bdf8" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Subtle AI 4-point star -->
+  <path d="M47 13L48.6 17.4L53 19L48.6 20.6L47 25L45.4 20.6L41 19L45.4 17.4L47 13Z" fill="#a5f3fc"/>
+</svg>
