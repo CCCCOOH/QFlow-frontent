@@ -1,18 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="qflow-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#18181b"/>
-      <stop offset="55%" stop-color="#312e81"/>
-      <stop offset="100%" stop-color="#4f46e5"/>
+    <linearGradient id="qf-bg" x1="8" y1="0" x2="56" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272c"/>
+      <stop offset="44%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#09090b"/>
     </linearGradient>
-    <linearGradient id="qflow-spark" x1="20" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+    <radialGradient id="qf-sheen" cx="32" cy="2" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="qf-bounce" cx="32" cy="64" r="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="qf-rim" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="qf-ring" x1="15" y1="13" x2="46" y2="46" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#c7d2fe"/>
+      <stop offset="62%" stop-color="#f0f0f3"/>
+      <stop offset="100%" stop-color="#c9c9d1"/>
     </linearGradient>
+    <linearGradient id="qf-tail" x1="34" y1="34" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#e4e4e7"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
+    </linearGradient>
+    <filter id="qf-elev" x="6" y="6" width="52" height="52" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+    <mask id="qf-cut">
+      <rect width="64" height="64" fill="#ffffff"/>
+      <path d="M32.5 32 L52.5 52" stroke="#000000" stroke-width="10.8" stroke-linecap="round"/>
+    </mask>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#qflow-bg)"/>
-  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
-  <circle cx="30" cy="30" r="14.5" stroke="url(#qflow-spark)" stroke-width="5.2" stroke-linecap="round"/>
-  <path d="M36 37L47.5 48.5" stroke="#38bdf8" stroke-width="5.2" stroke-linecap="round"/>
-  <path d="M47 13L48.6 17.4L53 19L48.6 20.6L47 25L45.4 20.6L41 19L45.4 17.4L47 13Z" fill="#a5f3fc"/>
+  <path d="M32 0 H45 C57 0 64 7 64 19 V45 C64 57 57 64 45 64 H19 C7 64 0 57 0 45 V19 C0 7 7 0 19 0 Z" fill="url(#qf-bg)"/>
+  <path d="M32 0 H45 C57 0 64 7 64 19 V45 C64 57 57 64 45 64 H19 C7 64 0 57 0 45 V19 C0 7 7 0 19 0 Z" fill="url(#qf-sheen)"/>
+  <path d="M32 0 H45 C57 0 64 7 64 19 V45 C64 57 57 64 45 64 H19 C7 64 0 57 0 45 V19 C0 7 7 0 19 0 Z" fill="url(#qf-bounce)"/>
+  <path d="M32 0.75 H44.7 C56.35 0.75 63.25 7.65 63.25 19.3 V44.7 C63.25 56.35 56.35 63.25 44.7 63.25 H19.3 C7.65 63.25 0.75 56.35 0.75 44.7 V19.3 C0.75 7.65 7.65 0.75 19.3 0.75 Z" stroke="url(#qf-rim)" stroke-width="1.2"/>
+  <g filter="url(#qf-elev)">
+    <rect x="16" y="15.5" width="29" height="29" rx="11.6" stroke="url(#qf-ring)" stroke-width="5.6" mask="url(#qf-cut)"/>
+    <path d="M34.8 34.3 L49 48.5" stroke="url(#qf-tail)" stroke-width="5.6" stroke-linecap="round"/>
+  </g>
 </svg>
